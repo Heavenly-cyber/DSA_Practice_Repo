@@ -1,3 +1,6 @@
+#include<bits/stdc++.h>
+using namespace std;
+
 class Solution {
 public:
     bool isPrime(int n) {
@@ -10,3 +13,13 @@ public:
         return true;
     }
 };
+
+int main(){
+	Solution s;
+	cout << "Enter the number you wanna check: ";
+	int n; cin >> n;
+	if (s.isPrime(n)) {
+		cout << "Is Prime";
+	}
+	else cout << "Not Prime";
+}
